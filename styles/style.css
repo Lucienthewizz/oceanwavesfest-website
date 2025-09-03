@@ -1,0 +1,831 @@
+/* Nohemi Font Faces */
+@font-face {
+  font-family: "Nohemi";
+  src: url("../assets/fonts/Nohemi-ExtraBold-BF6438cc5761ae2.woff")
+    format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Nohemi";
+  src: url("../assets/fonts/Nohemi-Medium-BF6438cc57ddecd.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Nohemi";
+  src: url("../assets/fonts/Nohemi-Regular-BF6438cc579d934.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Nohemi";
+  src: url("../assets/fonts/Nohemi-Thin-BF6438cc57e2011.woff") format("woff");
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Nohemi", sans-serif;
+  background-color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Header*/
+header.navbar-container {
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+header .navbar-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  max-width: 1350px;
+  margin: 0 auto;
+  height: 80px;
+  width: 100%;
+}
+header .logo img {
+  height: 48px;
+}
+header .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+header .nav-list {
+  display: flex;
+  gap: 8px;
+  list-style: none;
+}
+header .nav-item a {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  color: #222;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  display: block;
+}
+header .nav-item a:hover {
+  background: rgba(0, 119, 194, 0.1);
+  color: #0077c2;
+}
+
+/* Hamburger Menu */
+.hamburger-menu {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+}
+.hamburger-menu img {
+  width: 24px;
+  height: 24px;
+  color: #333;
+}
+
+/* Mobile Navigation */
+.mobile-nav {
+  display: none;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.mobile-nav.active {
+  display: block;
+}
+.mobile-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.mobile-nav-item {
+  border-bottom: 1px solid #eee;
+}
+.mobile-nav-item a {
+  display: block;
+  padding: 16px 32px;
+  color: #222;
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.mobile-nav-item a::after {
+  content: "→";
+  display: inline-flex;
+  margin-left: 15px;
+  transition: all 0.2s ease-in-out;
+}
+.mobile-nav-item a:hover::after {
+  transform: scaleX(0.9);
+}
+.mobile-nav-item a:hover {
+  background: rgba(0, 119, 194, 0.1);
+  color: #0077c2;
+}
+
+/* Main Content */
+main {
+  width: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 500px;
+  background: url("../assets/image/background-main.png") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-section .content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+}
+.hero-section .content-description {
+  color: #fff;
+}
+.content-details {
+  margin-top: 16px;
+}
+.hero-section .title,
+.hero-section .subtitle,
+.hero-section .year {
+  font-family: "Nohemi", sans-serif;
+  font-weight: 500;
+  font-size: 4rem;
+}
+.hero-section .year {
+  font-weight: bold;
+  margin-bottom: 32px;
+}
+.hero-section .content-description p {
+  font-family: "Nohemi", sans-serif;
+  font-weight: normal;
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+}
+.hero-section .hero-button {
+  font-family: "Nohemi", sans-serif;
+  font-weight: 500;
+  font-size: 1.2rem;
+  color: #fff;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin: 19px 0 20px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.hero-section .hero-button:hover {
+  background: #fff;
+  color: #0077c2;
+}
+.hero-section .content-image {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-section .content-image img {
+  width: auto;
+  height: 500px;
+  object-fit: contain;
+  /* Pakai relative karena ada spasi di bawah gambar (untuk memperbagus design) */
+  position: relative;
+  top: 10px;
+}
+
+/* Lineup Section */
+.lineup-section {
+  padding: 80px 32px;
+  background: #fff;
+}
+.lineup-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.section-title {
+  font-family: "Nohemi", sans-serif;
+  font-size: 2.5rem;
+  font-weight: normal;
+  color: #222;
+  margin-bottom: 16px;
+}
+.section-description {
+  font-family: "Inter", sans-serif;
+  font-weight: normal;
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 48px;
+  max-width: 700px;
+}
+.lineup-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  margin: 0 auto;
+  max-width: 800px;
+}
+.artist-card {
+  transition: transform 0.3s ease;
+}
+.artist-card:hover {
+  transform: translateY(-8px);
+}
+.artist-image {
+  width: 100%;
+  height: 240px;
+  border-radius: 12px;
+}
+.artist-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.artist-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+.artist-name {
+  font-family: "Nohemi", sans-serif;
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+.check-btn {
+  font-family: "Nohemi", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #222;
+  background: transparent;
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 8px 24px;
+  margin: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+.check-btn:hover {
+  background: #222;
+  color: #fff;
+}
+
+/* Divider #1 */
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #eee;
+  margin: 0 auto;
+  max-width: 1100px;
+}
+
+/* Oceanwaves Info Section */
+.oceanwaves-info-section {
+  padding: 80px 32px;
+  background: #fff;
+}
+.oceanwaves-info-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.oceanwaves-info-image {
+  flex-shrink: 0;
+  padding: 10px;
+}
+.oceanwaves-info-image img {
+  display: block;
+  width: 400px;
+  height: auto;
+}
+.oceanwaves-info-text {
+  max-width: 500px;
+}
+.oceanwaves-info-text .wave-logo {
+  height: 40px;
+  margin-bottom: 16px;
+}
+.oceanwaves-info-text h2 {
+  font-family: "Nohemi", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 16px;
+}
+.oceanwaves-info-text p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* About Section */
+.about-section {
+  padding: 80px 32px;
+  background: #b2daf0;
+  text-align: center;
+}
+.about-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.about-title {
+  font-family: "Nohemi", sans-serif;
+  font-size: 2.5rem;
+  font-weight: normal;
+  color: #222;
+  margin-bottom: 64px;
+}
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.team-member {
+  max-width: 320px;
+  border: 1px dashed #222;
+  border-radius: 8px;
+  padding: 20px;
+}
+.member-photo {
+  margin: 0 auto 24px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.member-photo .profile-picture {
+  width: auto;
+  height: 200px;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+}
+.member-role {
+  font-family: "Nohemi", sans-serif;
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: #222;
+  margin-bottom: 16px;
+}
+.member-description {
+  font-family: "Nohemi", sans-serif;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+/* Divider #2 */
+.waves-divider {
+  width: 100%;
+  height: 100%;
+}
+
+/* Tickets Section */
+.tickets-section {
+  padding: 80px 32px;
+  background: #fff;
+  text-align: center;
+}
+.tickets-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.ticket-description {
+  font-family: "Inter", sans-serif;
+  font-weight: normal;
+  font-size: 1.1rem;
+  color: #666;
+  margin: 0 auto 20px;
+  max-width: 700px;
+}
+.ticket-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 48px;
+  font-family: "Inter", sans-serif;
+}
+.ticket-table th,
+.ticket-table td {
+  border: 1px solid #ddd;
+  padding: 16px;
+  text-align: center;
+}
+.ticket-table th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+}
+.buy-btn {
+  font-family: "Nohemi", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: #0077c2;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.buy-btn:hover {
+  background: #005a9e;
+}
+
+/* FAQ Section */
+.faq-section {
+  padding: 120px 32px;
+  background: #fff;
+}
+.faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.faq-title {
+  font-family: "Nohemi", sans-serif;
+  font-size: 2.5rem;
+  font-weight: normal;
+  text-align: center;
+  color: #222;
+  margin-bottom: 16px;
+}
+.faq-list {
+  margin-top: 48px;
+  border-top: 1px solid #eee;
+}
+.faq-item {
+  border-bottom: 1px solid #eee;
+}
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 20px 5px;
+  font-family: "Inter", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #222;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.faq-question:hover {
+  background: #ecf5fc;
+}
+.faq-icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+  margin-right: 15px;
+}
+.faq-answer {
+  display: flex;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+  background: #ecf5fc;
+}
+.faq-answer p {
+  padding: 20px 15px 20px;
+  font-family: "Inter", sans-serif;
+  color: #555;
+  line-height: 1.6;
+}
+.reply-icon {
+  display: flex;
+  transform: scale(-1);
+  margin-left: 5px;
+  padding: 5px;
+}
+.faq-item.active .faq-answer {
+  max-height: 400px;
+}
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 80px 32px;
+  background: #f2f9fd;
+}
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+.contact-description {
+  font-family: "Inter", sans-serif;
+  font-weight: normal;
+  font-size: 1.1rem;
+  color: #666;
+  margin: 0 auto 20px;
+  max-width: 700px;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 48px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+.form-group label {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #333;
+}
+.form-group input,
+.form-group textarea {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+}
+.submit-btn {
+  font-family: "Nohemi", sans-serif;
+  font-size: 1.1rem;
+  font-weight: normal;
+  color: #fff;
+  background: #222;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.submit-btn:hover {
+  background: #444;
+}
+
+/* Aside*/
+.profile-aside {
+  padding: 60px 32px;
+}
+.profile-card {
+  max-width: 350px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  text-align: center;
+}
+.profile-card header {
+  margin-bottom: 20px;
+}
+.profile-photo {
+  width: auto;
+  height: 200px;
+  margin-bottom: 12px;
+}
+.profile-card h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+.profile-card p {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.profile-body p {
+  font-family: "Inter", sans-serif;
+  margin-bottom: 8px;
+}
+.profile-body p strong {
+  font-weight: 500;
+  color: #333;
+}
+
+/* Scroll to Top Button */
+#scrollToTopBtn {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  width: 50px;
+  height: 50px;
+  background-color: #0077c2;
+  border: 1px solid #222;
+  color: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  z-index: 1000;
+}
+
+#scrollToTopBtn:hover {
+  background-color: #005a9e;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 24px 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+}
+
+/*  Responsive Design */
+
+/* Tablet - (max-width: 1100px) */
+@media screen and (max-width: 1100px) {
+  header .navbar-wrapper,
+  .lineup-container,
+  .oceanwaves-info-container,
+  .about-container,
+  .tickets-container,
+  .contact-container,
+  .faq-container,
+  hr {
+    max-width: 90%;
+  }
+
+  .hero-section .content {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 32px;
+  }
+
+  .hero-section .content-image img {
+    height: 350px;
+  }
+
+  .lineup-grid {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .oceanwaves-info-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .team-grid {
+    gap: 48px;
+  }
+}
+
+/* Mobile - (max-width: 768px) */
+@media screen and (max-width: 768px) {
+  /* Show hamburger menu dan hide desktop nav */
+  header .navbar {
+    display: none;
+  }
+
+  .hamburger-menu {
+    display: block;
+  }
+
+  /* Sections */
+  .lineup-section,
+  .oceanwaves-info-section,
+  .about-section,
+  .tickets-section,
+  .contact-section,
+  .faq-section,
+  .profile-aside {
+    padding: 60px 24px;
+  }
+
+  /* Typography */
+  .hero-section .title,
+  .hero-section .subtitle,
+  .hero-section .year {
+    font-size: 3rem;
+  }
+
+  .section-title,
+  .oceanwaves-info-text h2,
+  .about-title,
+  .faq-title {
+    font-size: 2rem;
+  }
+
+  /* Hero */
+  .hero-section .content-image img {
+    height: 300px;
+  }
+
+  /* Oceanwaves Info */
+  .oceanwaves-info-image img {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  /* Tickets Table */
+  .ticket-table th,
+  .ticket-table td {
+    padding: 12px 8px;
+    font-size: 0.9rem;
+  }
+
+  .buy-btn {
+    padding: 8px 16px;
+  }
+}
+
+/* Small Mobile - (max-width: 480px) */
+@media screen and (max-width: 480px) {
+  header .navbar-wrapper {
+    padding: 0 24px;
+  }
+
+  .hero-section .content-image img {
+    height: 250px;
+  }
+
+  .hero-section .title,
+  .hero-section .subtitle,
+  .hero-section .year {
+    font-size: 2.5rem;
+  }
+
+  .section-title,
+  .oceanwaves-info-text h2,
+  .about-title {
+    font-size: 1.8rem;
+  }
+
+  /* Membuat tabel lebih responsif */
+  .ticket-table thead {
+    display: none;
+  }
+  .ticket-table,
+  .ticket-table tbody,
+  .ticket-table tr,
+  .ticket-table td {
+    display: block;
+    width: 100%;
+  }
+  .ticket-table tr {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .ticket-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    border: none;
+    border-bottom: 1px solid #eee;
+  }
+  .ticket-table td:before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: 50%;
+    padding-right: 10px;
+    white-space: nowrap;
+    text-align: left;
+    font-weight: bold;
+  }
+  .ticket-table td:last-child {
+    border-bottom: 0;
+  }
+}
